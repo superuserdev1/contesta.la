@@ -7,5 +7,15 @@
     "directory": ".",
     "html_handling": "drop-trailing-slash",
     "not_found_handling": "404-page"
-  }
+  },
+  "routes": [
+    {
+      "pattern": "contesta.la",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.contesta.la",
+      "custom_domain": true
+    }
+  ]
 }
