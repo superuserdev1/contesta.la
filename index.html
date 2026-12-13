@@ -15,6 +15,12 @@
   <meta property="og:title" content="contesta.la — Tu canal privado de soporte">
   <meta property="og:description" content="Una dirección personalizada para contactar con el soporte de HardToCrack sin repetir los datos de tu servicio en cada consulta.">
   <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://contesta.la/assets/og-contesta.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 
   <style>
     :root{
@@ -99,7 +105,7 @@
     .brand-name{font-size:1.18rem;font-weight:800;letter-spacing:.04em}
     .brand-name span{color:var(--green)}
     .brand-sub{font-size:.62rem;color:var(--dim);letter-spacing:.19em;text-transform:uppercase}
-    .nav-links{display:flex;align-items:center;gap:28px;color:var(--muted);font-size:.88rem}
+    .nav-links{display:flex;align-items:center;gap:22px;color:var(--muted);font-size:.88rem;white-space:nowrap}
     .nav-links a:hover,.nav-links a:focus-visible{color:#fff}
     .nav-actions{display:flex;align-items:center;gap:12px}
     .mobile-toggle{
@@ -110,7 +116,7 @@
     .button{
       display:inline-flex;align-items:center;justify-content:center;gap:10px;
       min-height:48px;padding:0 22px;border-radius:12px;border:1px solid transparent;
-      font-weight:750;transition:.2s ease;cursor:pointer;
+      font-weight:750;transition:.2s ease;cursor:pointer;white-space:nowrap;
     }
     .button.primary{background:var(--gradient);color:#03100b;box-shadow:0 12px 34px rgba(32,191,255,.16)}
     .button.primary:hover{transform:translateY(-2px);box-shadow:0 18px 42px rgba(46,230,138,.22)}
@@ -276,14 +282,18 @@
     .form-status{grid-column:1/-1;display:none;padding:13px 15px;border-radius:11px;font-size:.88rem}
     .form-status.success{display:block;border:1px solid rgba(46,230,138,.35);background:rgba(46,230,138,.07);color:var(--green)}
     .form-status.error{display:block;border:1px solid rgba(255,118,118,.35);background:rgba(255,118,118,.07);color:var(--danger)}
-    .honeypot{position:absolute;left:-9999px;opacity:0;pointer-events:none}
+    .form-note a,.form-status a{text-decoration:underline}
 
     footer{padding:54px 0 30px;border-top:1px solid var(--line);background:#04070b}
-    .footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:38px}
+    .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:38px}
     .footer-brand p{color:var(--dim);max-width:390px;margin-top:14px;font-size:.88rem}
     .footer-col h3{font-size:.82rem;text-transform:uppercase;letter-spacing:.1em;color:var(--dim);margin-bottom:13px}
     .footer-col a{display:block;color:var(--muted);padding:5px 0;font-size:.9rem}
     .footer-col a:hover{color:var(--cyan)}
+    .by{display:inline-flex;align-items:center;gap:9px;color:var(--muted)}
+    .by:hover{color:var(--cyan)}
+    .by img{width:20px;height:auto}
+    .by b{letter-spacing:.08em}
     .footer-bottom{
       margin-top:38px;padding-top:22px;border-top:1px solid var(--line);
       display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--dim);font-size:.78rem;
@@ -292,7 +302,11 @@
     .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
     .reveal.visible{opacity:1;transform:none}
 
+    @media (max-width:1180px){
+      .nav-actions .secondary{display:none}
+    }
     @media (max-width:980px){
+      .footer-grid{grid-template-columns:1fr 1fr}
       .hero-grid,.contact-shell{grid-template-columns:1fr}
       .route-card{max-width:680px}
       .feature-grid,.channel-grid{grid-template-columns:repeat(2,1fr)}
@@ -330,7 +344,9 @@
     "@context":"https://schema.org",
     "@type":"WebSite",
     "name":"contesta.la",
+    "url":"https://contesta.la/",
     "description":"Canal privado de soporte utilizado por HardToCrack.",
+    "publisher":{"@type":"Organization","name":"HardToCrack","url":"https://hardtocrack.com"},
     "inLanguage":"es"
   }
   </script>
@@ -341,7 +357,7 @@
 <header class="nav-shell">
   <div class="container nav">
     <a class="brand" href="#inicio" aria-label="Contesta.la, inicio">
-      <span class="brand-logo"><img src="assets/contestala-logo.png" alt="Logo de Contesta.la" width="1254" height="1254"></span>
+      <span class="brand-logo"><img src="/assets/contestala-logo.png" alt="Logo de contesta.la" width="256" height="256"></span>
       <div>
         <div class="brand-name">contesta<span>.la</span></div>
         <div class="brand-sub">Soporte privado · HardToCrack</div>
@@ -352,7 +368,9 @@
       <a href="#como-funciona">Cómo funciona</a>
       <a href="#ventajas">Ventajas</a>
       <a href="#canales">Canales</a>
+      <a href="#soporte">Planes</a>
       <a href="#faq">Preguntas</a>
+      <a href="https://sesiones.contesta.la">Sesiones</a>
     </nav>
 
     <div class="nav-actions">
@@ -553,7 +571,7 @@
           </div>
           <h3>Videollamada asistida</h3>
           <p>Acompañamiento visual para configuraciones que no pueden resolverse únicamente por correo.</p>
-          <small>Mediante cita previa</small>
+          <small><a href="https://sesiones.contesta.la">Con reserva en sesiones.contesta.la</a></small>
         </article>
         <article class="channel reveal">
           <div class="icon-box" aria-hidden="true">
@@ -567,48 +585,50 @@
     </div>
   </section>
 
-  <section class="section compact">
+  <section class="section compact" id="soporte">
     <div class="container">
       <div class="section-head reveal">
         <div>
-          <div class="eyebrow">Alcance orientativo</div>
-          <h2>Soporte adaptado al paquete.</h2>
+          <div class="eyebrow">Planes de soporte</div>
+          <h2>Soporte incluido con tu teléfono.</h2>
         </div>
-        <p class="lead">El alcance definitivo, los tiempos objetivo y las exclusiones se regulan en las condiciones del servicio contratado.</p>
+        <p class="lead">Cada paquete incluye un plan. Las incidencias, los plazos y las exclusiones se detallan en las <a class="gradient-text" href="https://hardtocrack.com/soporte/condiciones">condiciones del soporte</a>.</p>
       </div>
 
       <div class="support-levels">
         <article class="level reveal">
-          <div class="level-label">Nivel 01</div>
-          <h3>Essential</h3>
+          <div class="level-label">Incluido en Essential y Privacy</div>
+          <h3>Básico</h3>
           <ul>
-            <li>Soporte por correo</li>
-            <li>Consultas sobre GrapheneOS instalado</li>
-            <li>Actualizaciones e incidencias básicas</li>
+            <li>30 días desde la entrega</li>
+            <li>2 incidencias (Essential) o 3 (Privacy)</li>
+            <li>Primera respuesta en 3 días laborables</li>
+            <li>Por correo a tu dirección @contesta.la</li>
           </ul>
-          <div class="level-note">Para el funcionamiento esencial del dispositivo preparado por HardToCrack.</div>
+          <div class="level-note">Para las dudas de los primeros días con tu teléfono.</div>
         </article>
         <article class="level featured reveal">
-          <div class="level-label">Nivel 02</div>
-          <h3>Privacy</h3>
+          <div class="level-label">49 € · 12 meses</div>
+          <h3>Anual</h3>
           <ul>
-            <li>Todo lo incluido en Essential</li>
-            <li>Atención prioritaria por correo</li>
-            <li>Ayuda con VPN, eSIM y configuración avanzada</li>
+            <li>4 incidencias durante un año</li>
+            <li>Primera respuesta en 2 días laborables</li>
+            <li>Por correo @contesta.la o, si quieres, SimpleX</li>
           </ul>
-          <div class="level-note">Pensado para el ecosistema de privacidad configurado con el dispositivo.</div>
+          <div class="level-note">No se renueva solo: te avisamos 30 días antes de que termine.</div>
         </article>
         <article class="level reveal">
-          <div class="level-label">Nivel 03</div>
-          <h3>Elite</h3>
+          <div class="level-label">69 € · incluido en Elite</div>
+          <h3>Prioritario</h3>
           <ul>
-            <li>Todo lo incluido en Privacy</li>
-            <li>Soporte sobre Proton, SimpleLogin y dominio</li>
-            <li>Sesión asistida cuando el caso lo requiera</li>
+            <li>4 incidencias y 1 videollamada de 30 min</li>
+            <li>Respuesta el siguiente día laborable</li>
+            <li>Por correo @contesta.la o, si quieres, SimpleX</li>
           </ul>
-          <div class="level-note">La cobertura está sujeta al uso razonable y a los servicios expresamente contratados.</div>
+          <div class="level-note">Se puede contratar con Privacy; en Elite va incluido.</div>
         </article>
       </div>
+      <p class="lead reveal" style="margin-top:28px;font-size:.98rem">¿Sin plan o sin incidencias? Cada consulta se atiende como duda de 15 min por 20 €. Si necesitas más tiempo o atención en directo, <a class="gradient-text" href="https://sesiones.contesta.la">reserva una sesión</a>.</p>
     </div>
   </section>
 
@@ -640,7 +660,11 @@
         </div>
         <div class="faq-item reveal">
           <button class="faq-button" aria-expanded="false"><span>¿La dirección tiene fecha de caducidad?</span><span>+</span></button>
-          <div class="faq-answer"><p>Puede depender de la garantía, la vigencia del paquete o las condiciones de soporte contratadas. HardToCrack comunicará cualquier cambio aplicable.</p></div>
+          <div class="faq-answer"><p>Tu dirección sigue asociada a tu servicio; lo que caduca es el plan de soporte: el Básico dura 30 días desde la entrega y el Anual y el Prioritario, 12 meses. Sin plan vigente, cada consulta se atiende como duda de 15 min (20 €).</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-button" aria-expanded="false"><span>¿Puedo pedir ayuda sin haber comprado un teléfono?</span><span>+</span></button>
+          <div class="faq-answer"><p>Sí. En <a class="gradient-text" href="https://sesiones.contesta.la">sesiones.contesta.la</a> puedes reservar una sesión privada sobre privacidad, GrapheneOS o comunicaciones seguras, o comprar una guía para hacerlo por tu cuenta.</p></div>
         </div>
         <div class="faq-item reveal">
           <button class="faq-button" aria-expanded="false"><span>¿HardToCrack puede controlar mi teléfono de forma remota?</span><span>+</span></button>
@@ -664,7 +688,7 @@
           </div>
         </div>
 
-        <form id="supportForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+        <form id="supportForm" novalidate>
           <div class="field">
             <label for="name">Nombre o iniciales *</label>
             <input id="name" name="name" autocomplete="name" required>
@@ -685,12 +709,10 @@
             <label for="message">Describe tu solicitud *</label>
             <textarea id="message" name="message" required placeholder="Ej. He perdido mi dirección personalizada y necesito recuperarla."></textarea>
           </div>
-          <input type="hidden" name="source" value="contesta.la">
-          <input type="text" name="_gotcha" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
 
           <div class="form-footer">
-            <span class="form-note">Al enviar aceptas que HardToCrack utilice estos datos únicamente para gestionar tu solicitud de soporte.</span>
-            <button class="button primary" type="submit" id="submitButton">Enviar solicitud</button>
+            <span class="form-note">Se abre tu programa de correo con el mensaje preparado; nada se envía hasta que tú lo mandes. Usamos estos datos solo para gestionar tu solicitud (<a href="/privacidad">privacidad</a>).</span>
+            <button class="button primary" type="submit" id="submitButton">Preparar email</button>
           </div>
           <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
         </form>
@@ -704,7 +726,7 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <a class="brand" href="#inicio">
-          <span class="brand-logo"><img src="assets/contestala-logo.png" alt="Logo de Contesta.la" width="1254" height="1254"></span>
+          <span class="brand-logo"><img src="/assets/contestala-logo.png" alt="Logo de contesta.la" width="256" height="256"></span>
           <div>
             <div class="brand-name">contesta<span>.la</span></div>
             <div class="brand-sub">Soporte privado · HardToCrack</div>
@@ -724,11 +746,18 @@
         <a href="#ventajas">Privacidad por diseño</a>
         <a href="#contacto">Aviso sobre datos sensibles</a>
         <a href="mailto:security@hardtocrack.com">Reportar un problema</a>
-        <a href="https://hardtocrack.com">HardToCrack.com</a>
+      </div>
+      <div class="footer-col">
+        <h3>Legal</h3>
+        <a href="/condiciones">Condiciones</a>
+        <a href="/condiciones/sesiones">Condiciones de las sesiones</a>
+        <a href="/condiciones/publicaciones">Guías y libro</a>
+        <a href="/privacidad">Privacidad</a>
+        <a href="https://hardtocrack.com/aviso-legal">Aviso legal</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 HardToCrack. Todos los derechos reservados.</span>
+      <a class="by" href="https://hardtocrack.com"><img src="/assets/ht-logo.png" alt="" width="20" height="22"> Un servicio de <b>HARDTOCRACK</b> · 2026</a>
       <span>Sin cookies publicitarias · Sin trackers de terceros</span>
     </div>
   </div>
@@ -775,46 +804,28 @@
 
   const form = document.getElementById('supportForm');
   const statusBox = document.getElementById('formStatus');
-  const submitButton = document.getElementById('submitButton');
 
-  form.addEventListener('submit', async event => {
+  // Sin servicios de terceros: el formulario prepara un email en el programa de correo del visitante.
+  form.addEventListener('submit', event => {
     event.preventDefault();
     statusBox.className = 'form-status';
     statusBox.textContent = '';
+    if (!form.checkValidity()) { form.reportValidity(); return; }
 
-    if (!form.checkValidity()) {
-      form.reportValidity();
-      return;
-    }
+    const v = id => document.getElementById(id).value.trim();
+    const body = [
+      'Nombre o iniciales: ' + v('name'),
+      'Email de contacto: ' + v('email'),
+      'Pedido o referencia: ' + (v('order') || '—'),
+      'Modelo del dispositivo: ' + (v('device') || '—'),
+      '',
+      v('message'),
+    ].join('\n');
+    const subject = 'Soporte contesta.la' + (v('order') ? ' · ' + v('order') : '');
+    window.location.href = 'mailto:support@hardtocrack.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
 
-    if (form.action.includes('YOUR_FORM_ID')) {
-      statusBox.className = 'form-status error';
-      statusBox.textContent = 'Configura el identificador de Formspree antes de publicar el formulario.';
-      return;
-    }
-
-    submitButton.disabled = true;
-    submitButton.textContent = 'Enviando…';
-
-    try {
-      const response = await fetch(form.action, {
-        method: 'POST',
-        body: new FormData(form),
-        headers: { 'Accept': 'application/json' }
-      });
-
-      if (!response.ok) throw new Error('Form submission failed');
-
-      form.reset();
-      statusBox.className = 'form-status success';
-      statusBox.textContent = 'Solicitud enviada correctamente. El equipo de soporte la revisará.';
-    } catch (error) {
-      statusBox.className = 'form-status error';
-      statusBox.textContent = 'No se ha podido enviar la solicitud. Escríbenos a support@hardtocrack.com.';
-    } finally {
-      submitButton.disabled = false;
-      submitButton.textContent = 'Enviar solicitud';
-    }
+    statusBox.className = 'form-status success';
+    statusBox.innerHTML = 'Se ha abierto tu programa de correo con el mensaje listo. Si no se abre, escríbenos a <a href="mailto:support@hardtocrack.com">support@hardtocrack.com</a>.';
   });
 </script>
 </body>
