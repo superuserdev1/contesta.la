@@ -75,3 +75,7 @@ footer nav a{color:var(--muted);text-decoration:none}
     }
   }
 }
+.toc-inline{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 10px}
+.toc-inline a{font-size:.85rem;color:var(--muted);text-decoration:none;border:1px solid var(--line-strong);border-radius:999px;padding:4px 12px}
+.toc-inline a:hover{color:#fff;border-color:rgba(35,184,255,.5)}
+main section{scroll-margin-top:20px}
