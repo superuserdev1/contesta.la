@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planes de soporte · contesta.la</title>
+  <meta name="description" content="Contrata el plan de soporte Anual o Prioritario de contesta.la para tu teléfono de HardToCrack: 12 meses de ayuda por correo o SimpleX.">
+  <meta name="theme-color" content="#05080d">
+  <link rel="canonical" href="https://contesta.la/planes">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/legal.css">
+  <style>
+    .plans{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:26px 0 8px}
+    .plan-opt{position:relative;display:block;border:1px solid var(--line);border-radius:18px;padding:22px;background:var(--surface);cursor:pointer}
+    .plan-opt input{position:absolute;opacity:0;pointer-events:none}
+    .plan-opt:has(input:checked){border-color:rgba(46,230,138,.55);box-shadow:0 0 0 1px rgba(46,230,138,.35) inset}
+    .plan-opt:has(input:focus-visible){outline:2px solid var(--cyan);outline-offset:2px}
+    .plan-opt h3{margin:0 0 4px}
+    .plan-price{font-size:1.9rem;font-weight:800;margin:6px 0 10px}
+    .plan-price small{font-size:.85rem;color:var(--muted);font-weight:500}
+    .plan-opt ul{margin:0;padding-left:1.1em}
+    .plan-opt .for{color:var(--muted);font-size:.86rem;margin-top:10px}
+    form.buy{border:1px solid var(--line);border-radius:18px;padding:24px;background:rgba(255,255,255,.02);margin-top:22px}
+    .field{display:grid;gap:7px;margin-bottom:16px}
+    .field label,.legend{font-weight:650;font-size:.92rem}
+    .field input[type=text],.field input[type=email]{width:100%;min-height:48px;border-radius:12px;border:1px solid var(--line-strong);background:#081019;color:var(--text);padding:12px 14px;font:inherit}
+    .field input:focus{outline:2px solid var(--cyan);outline-offset:1px}
+    .hint{color:var(--dim);font-size:.84rem}
+    .methods{display:flex;flex-wrap:wrap;gap:10px}
+    .methods label{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line-strong);border-radius:999px;padding:9px 14px;cursor:pointer}
+    .check{display:flex;gap:10px;align-items:flex-start;font-size:.92rem;color:#d6dee4;margin:6px 0 18px}
+    .check input{margin-top:5px}
+    .pay{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border:0;border-radius:999px;background:var(--gradient);color:#02070b;font-weight:800;font-size:1rem;cursor:pointer}
+    .pay[disabled]{opacity:.6;cursor:progress}
+    .status{margin-top:14px;font-size:.92rem}
+    .status.error{color:#ff9b9b}
+    .status.ok{color:var(--green)}
+    @media (max-width:700px){.plans{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="top">
+  <div class="container">
+    <a class="brand" href="/" aria-label="contesta.la, inicio">
+      <span class="brand-logo"><img src="/assets/contestala-logo.png" alt="" width="256" height="256"></span>
+      <div><div class="brand-name">contesta<span>.la</span></div><div class="brand-sub">Soporte privado · HardToCrack</div></div>
+    </a>
+    <nav aria-label="Navegación"><a href="/">Inicio</a><a href="https://sesiones.contesta.la">Sesiones</a><a href="/condiciones">Condiciones</a><a href="/planes" aria-current="page">Planes</a><a href="/privacidad">Privacidad</a></nav>
+  </div>
+</header>
+<main id="contenido">
+  <div class="container">
+    <div class="eyebrow">Planes de soporte</div>
+    <h1>Un año de ayuda con tu teléfono.</h1>
+    <p class="meta">Para clientes de HardToCrack. Tu teléfono ya incluye el plan Básico el primer mes; con un plan anual sigues teniendo soporte 12 meses.</p>
+
+    <form class="buy" id="buy" novalidate>
+      <fieldset style="border:0;padding:0;margin:0">
+        <legend class="legend">1. Elige tu plan</legend>
+        <div class="plans">
+          <label class="plan-opt">
+            <input type="radio" name="plan" value="anual" checked>
+            <h3>Anual</h3>
+            <div class="plan-price">49 € <small>· 12 meses</small></div>
+            <ul><li>3 consultas durante un año</li><li>Primera respuesta en 48 h</li><li>Correo @contesta.la o, si quieres, SimpleX</li></ul>
+            <div class="for">Para Essential y Privacy.</div>
+          </label>
+          <label class="plan-opt">
+            <input type="radio" name="plan" value="prioritario">
+            <h3>Prioritario</h3>
+            <div class="plan-price">69 € <small>· 12 meses</small></div>
+            <ul><li>4 consultas durante un año</li><li>Primera respuesta en 24 h</li><li>Correo @contesta.la o, si quieres, SimpleX</li></ul>
+            <div class="for">Para Privacy. En Elite ya va incluido.</div>
+          </label>
+        </div>
+        <p class="hint">Las 48 h y 24 h se cuentan en días laborables. Los planes no se renuevan solos: te avisamos 30 días antes de que terminen. Si ya tienes un plan activo, el nuevo empieza cuando venza el actual.</p>
+      </fieldset>
+
+      <div class="legend" style="margin:22px 0 12px">2. Tus datos</div>
+      <div class="field">
+        <label for="address">Tu dirección de soporte</label>
+        <input type="text" id="address" name="address" placeholder="HTC-xxxxxx@contesta.la" autocomplete="off" required>
+        <span class="hint">Es la dirección @contesta.la que recibiste con tu teléfono. Así sabemos a qué pedido va el plan.</span>
+      </div>
+      <div class="field">
+        <label for="email">Email para el recibo y el aviso de activación</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+      </div>
+
+      <div class="legend" style="margin:6px 0 12px">3. Pago</div>
+      <div class="methods" id="methods"><span class="hint">Cargando métodos de pago…</span></div>
+      <label class="check"><input type="checkbox" id="accept" required> <span>Acepto las <a href="/condiciones/soporte">condiciones del soporte</a> y he leído la <a href="/privacidad">política de privacidad</a>.</span></label>
+      <button class="pay" type="submit" id="payBtn">Pagar 49 €</button>
+      <div class="status" id="status" role="status" aria-live="polite"></div>
+    </form>
+
+    <h2>¿Necesitas más que unas consultas?</h2>
+    <p>Para dudas puntuales sin plan, cada consulta se atiende como duda de 15 min por 20 €. Si necesitas tiempo en directo, en <a href="https://sesiones.contesta.la">sesiones.contesta.la</a> reservas sesiones sueltas de 15 a 60 min. Pronto también habrá bonos de 2, 3 y 5 sesiones con descuento, para tratar varios temas.</p>
+  </div>
+</main>
+</main>
+<footer>
+  <div class="container">
+    <a class="by" href="https://hardtocrack.com"><img src="/assets/ht-logo.png" alt="" width="22"> Un servicio de <b>HARDTOCRACK</b></a>
+    <nav aria-label="Legal"><a href="/condiciones">Condiciones</a><a href="/privacidad">Privacidad</a><a href="https://hardtocrack.com/aviso-legal">Aviso legal</a><a href="mailto:contact@hardtocrack.com">contact@hardtocrack.com</a></nav>
+  </div>
+</footer>
+<script>
+(() => {
+  const API = 'https://sesiones.contesta.la/api/plan';
+  const form = document.getElementById('buy');
+  const btn = document.getElementById('payBtn');
+  const status = document.getElementById('status');
+  const methodsBox = document.getElementById('methods');
+  const prices = { anual: 49, prioritario: 69 };
+  const say = (msg, kind) => { status.className = 'status' + (kind ? ' ' + kind : ''); status.textContent = msg; };
+  const plan = () => form.querySelector('input[name=plan]:checked').value;
+  const refreshBtn = () => { btn.textContent = 'Pagar ' + prices[plan()] + ' €'; };
+
+  const params = new URLSearchParams(location.search);
+  if (params.get('plan') && prices[params.get('plan')]) form.querySelector(`input[value=${params.get('plan')}]`).checked = true;
+  if (params.get('cancelado')) say('Has cancelado el pago. No se ha cobrado nada; puedes intentarlo de nuevo.');
+  form.querySelectorAll('input[name=plan]').forEach((r) => r.addEventListener('change', refreshBtn));
+  refreshBtn();
+
+  fetch(API).then((r) => r.json()).then((d) => {
+    if (!d.open || !d.methods.length) {
+      methodsBox.innerHTML = '<span class="hint">El pago en línea abre muy pronto. Mientras tanto, escríbenos a <a href="mailto:support@hardtocrack.com">support@hardtocrack.com</a> y te mandamos un enlace de pago.</span>';
+      btn.disabled = true; return;
+    }
+    methodsBox.innerHTML = d.methods.map((m, i) => `<label><input type="radio" name="method" value="${m.id}"${i ? '' : ' checked'}> ${m.label}</label>`).join('');
+  }).catch(() => {
+    methodsBox.innerHTML = '<span class="hint">No se pudieron cargar los métodos de pago. Recarga la página o escríbenos a <a href="mailto:support@hardtocrack.com">support@hardtocrack.com</a>.</span>';
+    btn.disabled = true;
+  });
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    say('');
+    const address = document.getElementById('address').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const method = form.querySelector('input[name=method]:checked')?.value;
+    if (!/^htc-[a-z0-9]{4,12}(@contesta\.la)?$/i.test(address)) return say('Escribe tu dirección de soporte, por ejemplo HTC-4g8d0d@contesta.la.', 'error');
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return say('Indica un email válido.', 'error');
+    if (!method) return say('Elige un método de pago.', 'error');
+    if (!document.getElementById('accept').checked) return say('Tienes que aceptar las condiciones del soporte.', 'error');
+    btn.disabled = true; say('Preparando el pago…');
+    try {
+      const r = await fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ plan: plan(), address, email, method, accept: true }) });
+      const d = await r.json();
+      if (!r.ok || !d.paymentUrl) throw new Error(d.error || 'No se pudo crear el pago.');
+      say('Te llevamos al pago… Te hemos enviado también el enlace por email.', 'ok');
+      location.href = d.paymentUrl;
+    } catch (err) {
+      say(err.message, 'error'); btn.disabled = false;
+    }
+  });
+})();
+</script>
+</body>
+</html>
